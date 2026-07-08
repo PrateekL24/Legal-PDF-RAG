@@ -1,0 +1,331 @@
+[
+    {
+        "id": 1,
+        "question": "What did the ASI conclude?",
+        "type": "fact",
+        "tag": ["asi"],
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [
+            594,
+            597,
+            598
+        ],
+        "expected_section": "PART N",
+        "expected_answer": "",
+        "retrieved_pages": [
+            598,
+            594,
+            526,
+            597,
+            540
+        ]
+    },
+    {
+        "id": 2,
+        "question": "What is the final judgement?",
+        "type": "fact",
+        "tag": ["final_judgement"],
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            274,
+            599,
+            557,
+            285,
+            556
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Who filed Suit 5?",
+        "type": "fact",
+        "tag": ["suit5"],
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            478,
+            402,
+            477,
+            479,
+            493
+        ]
+    },
+    {
+        "id": 4,
+        "question": "What is the Places of Worship Act?",
+        "type": "fact",
+        "tag": ["places_of_worship_act"],
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            124,
+            123,
+            121,
+            116,
+            116
+        ]
+    },
+    {
+        "id": 5,
+        "question": "What is Waqf?",
+        "type": "fact",
+        "tag": ["Waqf"],
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            844,
+            843,
+            844,
+            843,
+            843
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which suits were dismissed?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            781,
+            12,
+            726,
+            317,
+            256
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Which suits were partly decreed?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            25,
+            378,
+            750,
+            493,
+            499
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which court delivered this judgement?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            24,
+            27,
+            375,
+            280,
+            871
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Who were the main parties in the case?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            733,
+            478,
+            244,
+            479,
+            500
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What was the disputed property?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            169,
+            185,
+            219,
+            169,
+            532
+        ]
+    },
+    {
+        "id": 11,
+        "question": "What is Ram Janmabhoomi?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            48,
+            37,
+            35,
+            1042,
+            1042
+        ]
+    },
+    {
+        "id": 12,
+        "question": "What is Babri Masjid?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            842,
+            935,
+            236,
+            85,
+            945
+        ]
+    },
+    {
+        "id": 13,
+        "question": "What evidence did the ASI rely upon?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            597,
+            526,
+            582,
+            563,
+            706
+        ]
+    },
+    {
+        "id": 14,
+        "question": "What was the role of the Archaeological Survey of India?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            538,
+            986,
+            23,
+            536,
+            507
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What did Justice Sudhir Agarwal conclude?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            594,
+            722,
+            233,
+            743,
+            489
+        ]
+    },
+    {
+        "id": 16,
+        "question": "What did Justice S. U. Khan conclude?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            101,
+            526,
+            719,
+            99,
+            233
+        ]
+    },
+    {
+        "id": 17,
+        "question": "What did Justice D. V. Sharma conclude?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            124,
+            722,
+            733,
+            732,
+            369
+        ]
+    },
+    {
+        "id": 18,
+        "question": "What relief was granted to the Hindu parties?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            254,
+            9,
+            377,
+            502,
+            44
+        ]
+    },
+    {
+        "id": 19,
+        "question": "What relief was granted to the Muslim parties?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            254,
+            9,
+            919,
+            923,
+            41
+        ]
+    },
+    {
+        "id": 20,
+        "question": "What is Section 145 CrPC?",
+        "type": "fact",
+        "expected_document": "Ayodhya_Judgment_2019",
+        "expected_pages": [],
+        "expected_section": "",
+        "expected_answer": "",
+        "retrieved_pages": [
+            282,
+            273,
+            244,
+            273,
+            282
+        ]
+    }
+]

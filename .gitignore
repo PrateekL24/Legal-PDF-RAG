@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+.venv/
+
+# Secrets
+.env
+
+# Vector Database
+qdrant_db/
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+# Generated files
+data/processed/
