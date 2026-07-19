@@ -49,6 +49,8 @@ for chunk_file in chunk_files:
                 payload={
                     "document": chunk["document"],
                     "page": chunk["page"],
+                    "total_pages": chunk["total_pages"],
+                    "page_ratio": chunk["page_ratio"],
                     "section": chunk["section"],
                     "chunk_id": chunk["chunk_id"],
                     "chunk_size": chunk["chunk_size"],

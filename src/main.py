@@ -3,15 +3,13 @@ import requests
 from src.config.settings import settings
 from src.query_expander import expand_query
 from src.retriever import retrieve
+from src.context_builder import build_context
 
 API_KEY = settings.OPENROUTER_API_KEY
 
-
 print("Loading Legal AI Assistant...")
 
-
 while True:
-
     query = input("\nAsk Question (exit to quit): ")
 
     if query.lower() == "exit":
@@ -21,7 +19,6 @@ while True:
     # Expand Query
     # ---------------------------
     expanded_query = expand_query(query)
-
     print(f"\nExpanded Query : {expanded_query}")
 
     # ---------------------------
@@ -32,19 +29,7 @@ while True:
     # ---------------------------
     # Build Context
     # ---------------------------
-    context = ""
-
-    for rerank_score, result in results[:5]:
-
-        context += (
-            f"Rerank Score : {rerank_score:.4f}\n"
-            f"Document : {result.payload['document']}\n"
-            f"Section : {result.payload['section']}\n"
-            f"Page : {result.payload['page']}\n"
-            f"Chunk ID : {result.payload['chunk_id']}\n\n"
-            f"{result.payload['text']}\n"
-            f"\n{'=' * 80}\n\n"
-        )
+    context = build_context(results)
 
     # ---------------------------
     # Prompt
@@ -55,7 +40,6 @@ You are an expert Legal AI Assistant.
 Use ONLY the supplied context.
 
 Rules:
-
 - Never use outside knowledge.
 - If the answer is not found, say:
   "I could not find the answer in the supplied document."
@@ -65,25 +49,20 @@ Rules:
 - Don't hallucinate.
 
 Context:
-
 {context}
 
 Question:
-
 {query}
 
 Return exactly in this format:
 
 ## Answer
-
 ...
 
 ## Key Points
-
 - ...
 
 ## Sources
-
 - Page ...
 - Section ...
 """
@@ -92,7 +71,6 @@ Return exactly in this format:
     # Call OpenRouter
     # ---------------------------
     try:
-
         response = requests.post(
             "https://openrouter.ai/api/v1/chat/completions",
             headers={
